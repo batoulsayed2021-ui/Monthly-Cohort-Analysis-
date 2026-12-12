@@ -1,5 +1,16 @@
 # Monthly Cohort Analysis
 
+## Table of Contents
+- [What is Cohort Analysis?](#What-is-Cohort-Analysis?)
+- [Project Overview](#project-Overview)
+- [Data Sources](#Data-Sources)
+- [Tools Used](#Tools-Used)
+- [Data Cleaning and Preparation](#Data-Cleaning-and-Preparation)
+- [DAX Measures Used in the Report](#DAX-Measures-Used-in-the-Report)
+- [Business Problem](#Business-Problem)
+- [Dashboard Overview](#Dashboard-Overview)
+- [Recommendations](#Recommendations)
+
 ## What is Cohort Analysis?
 
 Cohort analysis is a behavioral-analytics technique that groups users who share a trait, usually the date they signed up or purchased, and follows their behavior over time. It surfaces trends in retention, churn, engagement, conversion, and customer lifetime value that overall averages can mask.
